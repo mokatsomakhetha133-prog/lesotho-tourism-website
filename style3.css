@@ -1,0 +1,115 @@
+body{
+			background: white;
+			color: black;
+		}
+		body.dark{
+			background: black;
+			color: white;
+		}
+
+
+		body{
+
+
+		}
+
+
+		
+	main{
+		display: flex;
+		margin: 1%;
+		
+
+		
+	}
+	
+
+	article{
+		margin: 2%;
+
+		
+
+	}
+
+	aside,table{
+		background:lightcyan;
+		font-weight: bold;
+	}
+
+	header{
+		text-align: center;
+		border: solid;
+		background: lightcyan;
+		padding: 1%;
+
+	}
+	button{
+		background: red;
+	}
+
+	h2{
+		text-align: center;
+		border: solid;
+		background: lightcyan;
+		padding: 1%;
+	}
+
+
+	#one{
+		background: lightcyan;
+		padding: 1%;
+		font-weight: bold;
+	}
+
+	footer{
+		margin-top: 5%;
+		font-weight: bold;
+		background: lightcyan;
+		border: solid;
+	}
+
+	nav{
+		justify-content: space-between ;
+
+
+		
+	}
+	a{
+		border: solid;
+		padding: 10px;
+		margin: 10px;
+		background: red;
+		color: yellow;
+	}
+
+	a:visited{
+
+			background: white;
+			color: blue;
+		}
+	a:hover{
+			background: orange;
+		}
+
+	a:active{
+		background: black;
+		}
+
+		@media (max-width: 320px) {
+
+			main{
+				display: flow;
+			}
+
+			nav{
+				display: grid;
+				grid-template-columns: repeat(2,1fr);
+			}
+
+			td,th{
+				display: flow;
+				
+			}
+		}
+		
+	

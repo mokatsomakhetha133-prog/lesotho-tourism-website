@@ -1,0 +1,127 @@
+body{
+			background: white;
+			color: black;
+		}
+		body.dark{
+			background: black;
+			color: white;
+		}
+		button{
+			background: red;
+		}
+
+		
+		 main{
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 20px;
+
+
+		}
+
+		section{
+			background:  lightcyan;
+			font-weight: bold;
+			padding: 2%;
+			border: solid;
+			border-radius: 5%;
+		}
+
+		header{
+			text-align: center;
+			border: solid;
+			background:  lightcyan;
+			border-radius: 5%;
+			padding: 3%;
+
+		}
+
+		h2{
+			text-align: center;
+			border: solid;
+			background:  lightcyan;
+			border-radius: 5%;
+			margin-top: 5%;
+
+
+		}
+
+		footer{
+			border: solid;
+			background:  lightcyan;
+			font-weight: bold;
+			padding: 1%;
+			margin: 2%;
+
+		}
+
+		a{
+			border: solid;
+			margin: 1%;
+			background: red;
+			padding: 10px;
+		}
+
+		a:visited{
+
+			background: white;
+			color: blue;
+		}
+		a:hover{
+			background: orange;
+		}
+
+		a:active{
+		background: black;
+		}
+
+		@media (max-width: 320px){
+
+			main{
+				gap: 50%;
+			}
+
+			.section2{
+				padding-bottom: 210% ;
+			}
+
+			.section1{
+				padding-bottom: 210%;
+			}
+			
+			footer{
+
+				margin-top: 900%;
+			}
+
+			.section3{
+				padding-bottom: 270%;
+
+			}
+
+			.section4{
+				padding-bottom: 300%;
+			}
+
+			main{
+				grid-gap: 5%;
+			}
+			nav{
+				display: grid ;
+				grid-template-columns: repeat(2,1fr);
+			}
+		}
+
+		@media (max-width: 768px){
+
+
+			footer{
+
+				margin-top: 14%;
+			}
+
+			section{
+				padding-bottom: 15%;
+			}
+		}
+		

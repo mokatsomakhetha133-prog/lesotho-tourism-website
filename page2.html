@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>TOURIST DESTINATIONS</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+	<link rel="stylesheet" href="style2.css">
+
+</head>
+
+<body>
+	<div class="container">
+	<header>
+	<h1><img src="icon1.jpg" height="50px" width="50px">LESOTHO TOURISM WEBSITE </h1><br>
+	<nav class="d-flex flex-wrap mb-7 ">
+		<a href="page1.html " class="btn btn-success border rounded "> home  </a>
+		<a href="page3.html" class="btn btn-success border rounded">services</a>
+		<a href="page4.html " class="btn btn-success border rounded">activities  </a>
+		<a href="page5.html" class="btn btn-success border rounded">gallery</a>
+		<a href="page6.html" class="btn btn-success border rounded">contact</a>
+	</nav>
+	</header>
+
+	<h2>THE PLACES THAT CAN BE VISITED IN LESOTHO: <img src="districticon.jpg" height="40px" width="40px"></h2><br><br>
+
+	<label class="form-label" style="font-weight: bolder;">SEACH HERE:</label>
+	<input class="form-control" type="text" id="her" placeholder="what do you want to search" onkeyup="me()">
+
+	<article>
+		
+		<section class="yeah">
+			<div class="one">
+				<img src="destination1.jpg" height="100%" width="95%">
+			</div>
+			<p>THESE ARE THE HOLES ON THE ROCKS,<br> WHICH ARE MOSTLY REFERRED TO<br> "LI BATE" BY THE BASOTHO PEOPLE.<br>THEY USE THEM MOSTLY FOR CRASHING<br> FOOD LIKE MAIZE,FLOUR AND OTHERS.</p>
+		</section>
+
+		<section class="yeah">
+			<img src="destination5.jpg" width="55%" height="55%">
+
+			<p>THIS IS THE ALOE WHICH IS MOSTLY<br> FOUND IN THE MOUNTAINS OF LESOTHO AND<br> IT IS REFERRED AS "LEKHALA". THE<br> BASOTHO PEOPLE USE IS MOSTLY AN A MINERAL<br> TO CURE FEW THING INCLUDING BEING BILEUSE</p>
+
+		</section>
+
+		<section class="yeah" id="three">
+			
+			<img src="destination4.jpg" width="85%" height="55%">
+			<p>THIS IS ONE OF THE BIGGEST DAMS IN<br> LESOTHO . IT IS  USED FOR FISHING,<br> WATER SPORTS ,ELECTRICITY <br>PRODUCTION AND OTHER THING.</p>
+
+		</section>
+
+
+		<section class="yeah">
+		   <img src="new1.jpg" width="85%" height="55%">
+		   <p>CAVE</p>
+	    </section>
+
+	    <section class="yeah">
+		   <img src="new2.jpg" width="85%" height="55%">
+		   <p >ROCK</p>
+	    </section>
+
+	    <section class="yeah">
+		   <img src="new3.jpg" width="85%" height="55%">
+		   <p>MORIJA</p>
+	    </section>
+
+	</article>
+
+	<button class="btn btn-success m-2" onclick="changemode()">dark/light</button>
+<script>
+	function changemode(){
+	document.body.classList.toggle("dark");
+    }
+
+    function me(){
+    	let x=document.getElementById("her").value;
+    	x=x.toLowerCase();
+
+    	let z=document.getElementsByClassName("yeah");
+    	for(let w=0; w<z.length; w++){
+    		let me=z[w].innerText.toLowerCase();
+    		if(me.includes(x)){
+    			z[w].style.display="block";
+    		}
+    		else{
+    			z[w].style.display="none";
+    			
+    			
+    			
+    		
+    		}
+    	}
+    }
+</script>
+
+	
+</body>
+
+    <footer>mokatso@copiryte</footer>
+  </div>
+</html>

@@ -1,0 +1,166 @@
+body{
+			background: white;
+			color: black;
+		}
+		body.dark{
+			background: black;
+			color: black;
+		}
+
+
+		
+		input {
+			width: 90%;
+			
+		}
+		form{
+			display: block;
+			width: 70%;
+			background: lightcyan;
+			padding: 0px;
+		}
+
+		body{
+			background-image: url("formbackground.jpg");
+			background-repeat: no-repeat;
+			background-size: cover;
+			display: flow;
+			
+		}
+		#bonang{
+			clear: both;
+			display: block;
+			width: 80%;
+			background: white;
+			color: black;
+			padding: 20px;
+			margin-top: 30px;
+			border: 2px solid red;
+			border-radius: 8px;
+			box-sizing: border-box;
+			word-wrap: break-word;
+			overflow: break-word;
+			word-break: break-word;
+			white-space: normal;
+			overflow-x: hidden;
+
+
+		}
+		#bonang small,#bonang p{
+			max-width: 100%;
+			word-wrap: break-word;
+			overflow-wrap: break-word;
+		}
+
+
+
+		main{
+
+			display: block !important;
+			justify-content:space-between ;
+			width: 100%;
+
+
+		}
+
+		section{
+			background: lightcyan;
+			font-weight: bolder;
+			padding: 1%;
+			margin-bottom: 20px;
+			width: 90%;
+		}
+
+		h1{
+			text-align: center;
+			font-weight: bolder;
+			border: solid;
+			padding: 2%;
+			background: lightcyan;
+		}
+
+		h3{
+			background: lightcyan;
+			text-align: center;
+			padding: 1%;
+			border: solid;
+
+		}
+
+		h2{
+			text-align: center;
+			font-weight: bolder;
+			border: solid;
+			margin: 2%;
+			background: lightcyan;
+			margin-top: 10%;
+		}
+		footer{
+			background: lightcyan;
+			font-weight: bolder;
+			border: solid;
+		}
+
+		nav{
+			margin-top: -7%;
+			margin-left: 1%;
+
+		}
+
+		a{
+			border: solid;
+			background: red;
+			
+			margin: 1%;
+			padding: 1px;
+		}
+
+		a:visited{
+
+			background: white;
+			color: blue;
+		}
+		a:hover{
+			background: orange;
+		}
+
+		a:active{
+		background: black;
+		}
+		button{
+			background: red;
+		}
+
+
+		@media(max-width: 320px) {
+
+			main{
+				display: flow;
+				
+			}
+			nav{
+				display: flow;
+				margin: 2%;
+			}
+			a{
+				margin: 5%;
+				display: flow;
+				width: 18%;
+			}
+
+			section{
+				margin: 1%;
+
+			}
+			textarea{
+				width: 70%;
+			}
+		}
+
+		@media (max-width: 768px) {
+
+			nav{
+				margin-top: 2%;
+
+			}
+		}

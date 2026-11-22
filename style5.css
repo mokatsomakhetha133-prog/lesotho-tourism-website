@@ -1,0 +1,75 @@
+body{
+			background: white;
+			color: black;
+		}
+		body.dark{
+			background: black;
+			color: white;
+		}
+		button{
+			background: red;
+			
+			
+		}
+
+		
+		main{
+			display: grid;
+			grid-template-columns: repeat(4, 1fr);
+		}
+
+		h2{
+
+			text-align: center;
+			border: solid;
+			background:  lightcyan;
+			border-radius: 2%;
+		}
+		section{
+			background:  lightcyan;
+			margin: 3%;
+			padding: 2%;
+			border: solid green;
+			border-radius: 5%;
+		}
+
+		header{
+			text-align: center;
+			border: solid;
+			background:  lightcyan;
+			border-radius: 2%;
+			padding: 3%;
+
+		}
+		
+			
+		
+
+		a{
+			border: solid;
+			margin: 1%;
+			background: red;
+			padding: 10px;
+		}
+
+		a:visited{
+
+			background: white;
+			color: blue;
+		}
+		a:hover{
+			background: orange;
+		}
+
+		a:active{
+		background: black;
+		}
+
+		@media (max-width: 320px) {
+
+
+			nav{
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}

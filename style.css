@@ -1,0 +1,114 @@
+body{
+			background-image: url("lesothoicon.jpg"  );
+			background-repeat: no-repeat;
+			background-size: cover;
+
+			}
+			body{
+			background: white;
+			color: black;
+		}
+		body.dark{
+			background: black;
+			color: white;
+		}
+
+		button{
+			background: red;
+		}
+
+
+			header{
+				text-align: center;
+				border-style: solid;
+				background: lightcyan;
+				padding: 1.5%;
+				
+			}
+
+			h4{
+				color: black;
+
+			}
+
+			section{
+
+				align: center;
+				margin: 35px;
+				padding: 3%;
+				border-style: solid;
+				border-radius: 2%;
+				font-size: 20px;
+				color: black;
+				background: lightcyan;
+				font-weight: bold;
+			}
+
+			article{
+				display: flex;
+			}
+
+			h2{
+
+				text-align: center;
+				border-style: solid;
+				background: lightcyan;
+				padding: 1%;
+				font-weight: bold;
+				
+			}
+
+			footer{
+			border-radius: 2%;
+			border-style: solid;
+			font-weight: bold;
+			background: lightcyan;
+
+		}
+
+		a{
+			border: solid;
+			padding: 10px;
+			margin: 10px;
+			background: red;
+			color: yellow;
+		}
+
+		
+	a:visited{
+
+			background: white;
+			color: blue;
+		}
+	a:hover{
+			background: orange;
+		}
+
+	a:active{
+		background: black;
+		}
+
+		@media (max-width: 600px) {
+
+			article{
+				display: flow;
+			}
+
+			nav{
+				display: grid;
+				grid-template-columns: repeat(2,1fr);
+
+			}
+		}
+
+		@media (max-width: 768px) {
+
+			article{
+				
+				margin-right: 5%;
+				display: flow;
+			}
+		}
+		
+		
+		
