@@ -13,10 +13,10 @@
 <body>
 
  <div class="container">
-	<header>
-	 <h1 class="p-8">LESOTHO TOURISM WEBSITE<img src="icon1.jpg" width="50px" height="50px"></h1>
+	<header class="bg-success p-5">
+	 <h1 class="p-8"><img src="icon1.jpg" width="50px" height="50px">LESOTHO TOURISM WEBSITE</h1>
 	 <nav>
-	 	<a href="page1.html" class="btn btn-success mt-5">home</a>
+	 	<a href="index.html" class="btn btn-success mt-5">home</a>
 	 	<a href="page2.html" class="btn btn-success mt-5">about</a>
 	 	<a href="page3.html" class="btn btn-success mt-5">services</a>
 	 	<a href="page4.html" class="btn btn-success mt-5">activities</a>
@@ -31,7 +31,7 @@
 
 
 	<section>
-	<form class="ml-5" method="post">
+	<form action="/action_page.php" class="ml-5 bg-success " method="post">
 		<h4>REGISTRATION AND BOOKING FORM</h4>
 		<label class="form-label">NAME:</label>
 		<input class="form-control" type="text" minlength="2" id ="name" placeholder="insert name here"><br><br>
@@ -39,7 +39,7 @@
 		<label class="form-label">SURNAME:</label>
 		<input class="form-control" type="text" minlength="2" id ="surname" placeholder="insert surname here"><br><br>
 
-		<label class="form-label">EMAIL:</label>
+		<label for="email"  class="form-label">EMAIL:</label>
 		<input class="form-control" type="email" maxlength="50" id ="email" placeholder="insert email here"><br><br>
 
 
@@ -64,7 +64,7 @@
 
 	</section>
 
-		<section>
+		<section class="bg-success">
 
 		<textarea id="message" name="message" rows="20" cols="70" placeholder="type any info.... here" ></textarea><br><br>
 
@@ -100,8 +100,9 @@
 		<input class="form-control" type="number" id="phonenumber" placeholder="type the phonr number  here"><br><br>
 
 		<p id="total">TOTAL:</p>
-		<button class="btn btn-primary" onclick="alert('information submitted successfully') " type="submit" onclick="submitAnderase()" >submint info..</button>
+		
 
+      <button class="btn btn-primary" type="submit" onclick="alert('message submitted')">submint info..</button>
 
 	</section>
 
@@ -109,7 +110,6 @@
 
 
   
-
 	</form><br>
 </main><br>
 
@@ -123,6 +123,10 @@
 
  
  <script>
+
+ 	function message(){
+ 		alert("message submitted successfully");
+ 	}
 	 function changemode(){
 	 document.body.classList.toggle("dark");
    }
@@ -190,7 +194,7 @@
 
    	let answer=s*n*ammount ;
 
-   	document.getElementById("total").innerHTML="ammount for your booking is :" + answer;
+   	document.getElementById("total").innerHTML="Ammount for your booking is :" + answer;
    	return answer;
 
    	}
