@@ -14,47 +14,51 @@
 	
 	
 </head>
+<div class="container">
 <body>
-	<div class="container">
+
+	
 	<main>
 
-	<header>
+	<header class="card-header bg-success ">
 	<h1><img src="icon1.jpg" height="50px" width="50px">LESOTHO TOURISM WEBSITE </h1><br><br><br>
 
-	<nav>
-		<a href="page2.html " class="btn btn-success">about  </a>
-		<a href="page3.html" class="btn btn-success">services</a>
-		<a href="page4.html " class="btn btn-success">activities  </a>
-		<a href="page5.html" class="btn btn-success">gallery</a>
-		<a href="page6.html" class="btn btn-success">contact</a>
+	<nav class="card-link">
+		<a href="index.html " class="btn btn-success card-link">Home </a>
+		<a href="page2.html " class="btn btn-success">About  </a>
+		<a href="page3.html" class="btn btn-success">Services</a>
+		<a href="page4.html " class="btn btn-success">Activities  </a>
+		<a href="page5.html" class="btn btn-success">Gallery</a>
+		<a href="page6.html" class="btn btn-success">Contact</a>
 	</nav>
 
-	</header>
+	</header >
 
-	<h2 class="m-3">ABOUT LESOTHO: <img src="abouticon.jpg" height="40px" width="40px"></h2><br><br>
+	<h2 class="m-3 ">ABOUT LESOTHO: <img src="abouticon.jpg" height="40px" width="40px"></h2><br><br>
 	<label class="form-label" style="font-weight: bolder;">SEARCH HERE:</label>
 	 <input class="form-control" type="text" id="mxm" placeholder="looking for what!!" onkeyup="get()">
+	 <p class="rama"></p>
 
 	<article>
 	  
 		
 		   
-		      <section class="three">
+		      <section class="three card shadow-rounded" >
 
-			    <h4>10 DISTRICTS OF LESOTHO INCLUDE: <img src="districticon.jpg" height="40px" width="40px"></h4>
-			      <ol type="1">
+			    <h4 class="card-tittle">10 DISTRICTS OF LESOTHO INCLUDE: <img src="districticon.jpg" height="40px" width="40px"></h4>
+			      <ol class="card-body list-group bg-secondary" type="1">
 				
 
-				   <li>MOHALE'S HOEK</li>
-				   <li>MAFETENG</li>
-				   <li>QUTHING</li>
-				   <li>LERIBE</li>
-				   <li>BEREA</li>
-				   <li>MOKHOTLONG</li>
-				   <li>MASERU</li>
-				   <li>THABA-TSEKA</li>
-				   <li>BOTHA-BUTHE</li>
-				   <li>QACHA'S NEK</li>
+				   <li class="list-group-item">MOHALE'S HOEK</li>
+				   <li class="list-group-item">MAFETENG</li>
+				   <li class="list-group-item">QUTHING</li>
+				   <li class="list-group-item">LERIBE</li>
+				   <li class="list-group-item">BEREA</li>
+				   <li class="list-group-item">MOKHOTLONG</li>
+				   <li class="list-group-item">MASERU</li>
+				   <li class="list-group-item">THABA-TSEKA</li>
+				   <li class="list-group-item">BOTHA-BUTHE</li>
+				   <li class="list-group-item">QACHA'S NEK</li>
 
 			     </ol>
 
@@ -62,28 +66,28 @@
 		  
 		 
 	 
-	   <section class="three">
-		  <h4>MOUNTAINS: <img src="mountainicon.jpg" height="40px" width="40px"></h4>
-		  <p>LESOTHO IS CONSIDERED ONE OF THE<br> MOUNTANIOUS COUNTRIES IN THE WORLD AND<br> THE TOP IN AFRICA WHICH INCLUDES:</p>
+	   <section class="three card shadow-rounded ">
+		  <h4 class="card-tittle">MOUNTAINS: <img src="mountainicon.jpg" height="40px" width="40px"></h4>
+		  <p class="card-body" >LESOTHO IS CONSIDERED ONE OF THE<br> MOUNTANIOUS COUNTRIES IN THE WORLD AND<br> THE TOP IN AFRICA WHICH INCLUDES:</p>
 
-		  <ol type="i">
+		  <ol class="card-body list-group bg-secondary" type="i">
 			
-			<li>THABA-BOSIU</li>
-			<li>THABANA NTLENYANE</li>
-			<li>THABANA LI MMELE</li>
+			<li class="list-group-item">THABA-BOSIU</li>
+			<li class="list-group-item">THABANA NTLENYANE</li>
+			<li class="list-group-item">THABANA LI MMELE</li>
 		  </ol>
 		  <p>CONSIDERED MOST.</p>
 	   </section>
       
 
   
-	<section class="three"  >
-		<h4>THE RIVERS OF LESOTHO INCLUDE: <img src="rivericon.jpg" height="40px" width="40px"></h4>
-		<ul>
+	<section class="three  card shadow-rounded  " >
+		<h4 class="card-tittle">THE RIVERS OF LESOTHO INCLUDE: <img src="rivericon.jpg" height="40px" width="40px"></h4>
+		<ul class="card-body list-group bg-secondary" >
 			
-			<li>SENQU</li>
-			<li>MOHOKARE</li>
-			<li>MAKHALENNG</li>
+			<li class="list-group-item ">SENQU</li>
+			<li class="list-group-item">MOHOKARE</li>
+			<li class="list-group-item">MAKHALENNG</li>
 		</ul>
 		<p>CONSIERED AS HUGE ONES</p>
 	</section>
@@ -92,7 +96,10 @@
 
 	</main>
 
-	<button class="btn btn-primary m-3" onclick="changemode()">dark/light</button>
+	<button id="thuto" class="btn btn-primary m-3 " onclick="changemode(),spinner()">
+	  <span id="spinner" class="spinner-border spinner-border-sm" style="display: none;"></span>
+	  <span id="btnText">Dark/Light</span>
+	</button>
 <script>
 	function changemode(){
 	document.body.classList.toggle("dark");
@@ -110,16 +117,34 @@
  		}
  		else{
  			b[c].style.display="none ";
+ 			document.getElementById("rama").innerText="not found"
+
 
  		}
  	}
 
  }
+function spinner(){
+	document.getElementById("spinner").style.display="inline-block";
+	document.getElementById("btnText").innerText="loading....";
+	document.getElementById("thuto").disabled=true;
+
+	setTimeout(function(){
+		document.getElementById("spinner").style.display="none";
+		document.getElementById("btnText").innerText="switch mode";
+		document.getElementById("thuto").disabled=false;
+		alert("mode changed");
+	},100);
+	
+
+}
+
+ 
 </script>
 
 	
 </body>
-<footer>mokatso@copiryte</footer>
+<footer class="card-footer ">mokatso@copiryte</footer>
  </div>
 
 </html>
