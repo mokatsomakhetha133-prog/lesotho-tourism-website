@@ -35,12 +35,27 @@ body{
 		background:lightcyan;
 		font-weight: bold;
 	}
+	article,aside,table:hover{
+		transform:scale(1.02);
+				box-shadow: 0 20px 40px rgba(0, 0, 0, 1.15);
+				transform:translateY(10px);
+				opacity: 2;
+				filter:brightness(1.3);	
+	}
+	p:hover{
+		transform:scale(1.02);
+				box-shadow: 0 20px 40px rgba(0, 0, 0, 1.15);
+				transform:translateY(10px);
+				opacity: 2;
+				filter:brightness(1.3);	
+	}
 
 	header{
 		text-align: center;
-		border: solid;
+		display: flex;
+		margin-top: 2%;
 		background: lightcyan;
-		padding: 1%;
+		padding: 2%;
 
 	}
 	button{
@@ -49,7 +64,7 @@ body{
 
 	h2{
 		text-align: center;
-		border: solid;
+		
 		background: lightcyan;
 		padding: 1%;
 	}
@@ -65,7 +80,7 @@ body{
 		margin-top: 5%;
 		font-weight: bold;
 		background: lightcyan;
-		border: solid;
+		
 	}
 
 	nav{
@@ -102,7 +117,7 @@ body{
 			}
 
 			nav{
-				display: grid;
+				display: flow;
 				grid-template-columns: repeat(2,1fr);
 			}
 
@@ -110,6 +125,17 @@ body{
 				display: flow;
 				
 			}
+			header{
+				padding-bottom: 10%;
+			}
 		}
 		
-	
+	@media(max-width: 768px){
+		
+			
+			main{
+				display: grid;
+				grid-column-template: repeat(1,1fr);
+			}
+		
+	}
